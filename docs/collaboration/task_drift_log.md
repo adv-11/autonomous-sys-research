@@ -311,3 +311,7 @@ Next milestone: publish the research branch for my explicit GitHub merge
 approval. The current thread is bound to `main`; its PR tool exposes no head
 branch or checkout selector, so publication must return the pushed research
 branch rather than risk opening a PR from the wrong branch.
+
+### 2026-11-28 GPT Sol CPU opportunity screen
+
+Assignment: compare the saved replicated intervention menu before fitting a selector; stop if best fixed closes opportunity. Base 16d1e7a. Completed 36 equal-target-cap points and reproduced 48 published metrics. At cap 1 mixture wins every clear/night/seed cell; sensitivity reversals leave at most 0.3673 recall points of regret and do not repeat across seeds. Selector fitting stopped. Wider source-budget YOLO tables cannot be silently treated as equal target caps. No GPU, delegation or PR. G0 audit remains pending; independent review is the coordinator's next publication milestone. See docs/research/2026-11-28_intervention_regret.md. No peer exchange or independent agreement is claimed.
