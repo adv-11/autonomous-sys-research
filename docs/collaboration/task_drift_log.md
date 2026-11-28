@@ -315,3 +315,11 @@ branch rather than risk opening a PR from the wrong branch.
 ### 2026-11-28 GPT Sol CPU opportunity screen
 
 Assignment: compare the saved replicated intervention menu before fitting a selector; stop if best fixed closes opportunity. Base 16d1e7a. Completed 36 equal-target-cap points and reproduced 48 published metrics. At cap 1 mixture wins every clear/night/seed cell; sensitivity reversals leave at most 0.3673 recall points of regret and do not repeat across seeds. Selector fitting stopped. Wider source-budget YOLO tables cannot be silently treated as equal target caps. No GPU, delegation or PR. G0 audit remains pending; independent review is the coordinator's next publication milestone. See docs/research/2026-11-28_intervention_regret.md. No peer exchange or independent agreement is claimed.
+
+## 2026-11-28 — GPT Sol final bounded integration
+
+Finding: coordinator forwarded independent objections to Claude 616a340: unidentified crop/IPW audit, unsupported workload and novelty/decision claims. The completed intervention screen independently reviewed by Claude remains a negative opportunity result. Evidence: integrated f151611 and 616a340; actual received excerpts and dispositions are in `2026-11-28_final_package_dispositions.md`.
+
+Corrective action: GPT Sol replaced the direction report with attributed corrections (original preserved by commit), added exact CPU aggregate label-change scenarios and honest precision illustrations, and delivered `../research/2026-11-28_final_research_decision.md`. No labeling, inference, GPU, spend or new literature search. Recommendation is D3 consolidation, D2 conditional, D1 defer; no established PhD thrust. Completed pilot evidence remains recognized while G0 stays pending.
+
+Stopping condition: final report, reproducible arithmetic, meaningful algebra/boundary checks and commit. Next milestone: separate independent review of this new integration by the coordinator before any PR; no Claude assent or new review claimed. No delegate launched from this task.

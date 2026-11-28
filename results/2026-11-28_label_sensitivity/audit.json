@@ -1,0 +1,159 @@
+{
+  "author": "GPT Sol",
+  "source": "docs\\research\\2026-11-15_bdd_clearday_transfer\\B_1280.json",
+  "source_sha256": "9b88b42b6b39ccbfa1a93d1a98e11664b485bb63382f3f31eb9023d138521c58",
+  "operating_point": "YOLO11s B 1280 seed0 source recall 0.80",
+  "counts": {
+    "clear_day": {
+      "tp": 1988,
+      "fp": 7988,
+      "gt": 2450,
+      "images": 1764
+    },
+    "night": {
+      "tp": 1931,
+      "fp": 9293,
+      "gt": 2843,
+      "images": 3929
+    }
+  },
+  "gap": 0.13221647153409377,
+  "scenarios": [
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "night",
+      "scenario": "add_all_matched",
+      "minimum_changes": 738,
+      "corrected_recall": 0.7453225356045797,
+      "fraction_original_gt": 0.2595849454801266
+    },
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "night",
+      "scenario": "delete_only_unmatched",
+      "minimum_changes": 253,
+      "corrected_recall": 0.7455598455598456,
+      "fraction_original_gt": 0.0889905029897995
+    },
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "night",
+      "scenario": "geometry_net_TP_gain",
+      "minimum_changes": 188,
+      "corrected_recall": 0.745339430179388,
+      "fraction_original_gt": 0.0661273302849103
+    },
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "clear_day",
+      "scenario": "add_all_unmatched",
+      "minimum_changes": 218,
+      "corrected_recall": 0.7451274362818591,
+      "fraction_original_gt": 0.08897959183673469
+    },
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "clear_day",
+      "scenario": "delete_only_matched",
+      "minimum_changes": 636,
+      "corrected_recall": 0.7453142227122381,
+      "fraction_original_gt": 0.2595918367346939
+    },
+    {
+      "gap_fraction_removed": 0.5,
+      "condition": "clear_day",
+      "scenario": "geometry_net_TP_loss",
+      "minimum_changes": 162,
+      "corrected_recall": 0.7453061224489796,
+      "fraction_original_gt": 0.06612244897959184
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "night",
+      "scenario": "add_all_matched",
+      "minimum_changes": 1994,
+      "corrected_recall": 0.8114533801943353,
+      "fraction_original_gt": 0.7013717903622934
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "night",
+      "scenario": "delete_only_unmatched",
+      "minimum_changes": 464,
+      "corrected_recall": 0.8116855821773854,
+      "fraction_original_gt": 0.1632078790010552
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "night",
+      "scenario": "geometry_net_TP_gain",
+      "minimum_changes": 376,
+      "corrected_recall": 0.8114667604642983,
+      "fraction_original_gt": 0.1322546605698206
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "clear_day",
+      "scenario": "add_all_unmatched",
+      "minimum_changes": 477,
+      "corrected_recall": 0.6791937137000341,
+      "fraction_original_gt": 0.1946938775510204
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "clear_day",
+      "scenario": "delete_only_matched",
+      "minimum_changes": 1010,
+      "corrected_recall": 0.6791666666666667,
+      "fraction_original_gt": 0.4122448979591837
+    },
+    {
+      "gap_fraction_removed": 1.0,
+      "condition": "clear_day",
+      "scenario": "geometry_net_TP_loss",
+      "minimum_changes": 324,
+      "corrected_recall": 0.6791836734693878,
+      "fraction_original_gt": 0.13224489795918368
+    }
+  ],
+  "precision_illustrations": [
+    {
+      "condition": "clear_day",
+      "images": 200,
+      "expected_people_at_observed_density": 277.77777777777777,
+      "illustrative_iid_halfwidth": 0.04600133285025555
+    },
+    {
+      "condition": "clear_day",
+      "images": 400,
+      "expected_people_at_observed_density": 555.5555555555555,
+      "illustrative_iid_halfwidth": 0.032527854402035185
+    },
+    {
+      "condition": "clear_day",
+      "images": 800,
+      "expected_people_at_observed_density": 1111.111111111111,
+      "illustrative_iid_halfwidth": 0.023000666425127776
+    },
+    {
+      "condition": "night",
+      "images": 200,
+      "expected_people_at_observed_density": 144.7187579536778,
+      "illustrative_iid_halfwidth": 0.07605107450278475
+    },
+    {
+      "condition": "night",
+      "images": 400,
+      "expected_people_at_observed_density": 289.4375159073556,
+      "illustrative_iid_halfwidth": 0.05377623049744244
+    },
+    {
+      "condition": "night",
+      "images": 800,
+      "expected_people_at_observed_density": 578.8750318147112,
+      "illustrative_iid_halfwidth": 0.03802553725139238
+    }
+  ],
+  "checks": "sign/neutral-addition/deletion/geometry algebra; every integer boundary checked at n and n-1",
+  "limitations": "One-sided algebra only; fixed assignments except specified net TP change; not audited labels, uncertainty bounds, or per-box geometry predictions."
+}
