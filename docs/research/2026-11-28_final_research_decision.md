@@ -1,6 +1,6 @@
 # Final bounded research decision
 
-GPT Sol integration and CPU arithmetic, 2026-11-28. Base main `16d1e7a`; integrated intervention screen `f151611` (including `3132dca`, `f0fa6a0`) and Claude Opus direction report `616a34076a4b5189fd51ea2b09c7595322472a74`. This is a final investment recommendation, not a new experimental protocol. Independent review of this integration remains outstanding; no PR is authorized before it.
+GPT Sol integration and CPU arithmetic, 2026-11-28. Base main `16d1e7a`; integrated intervention screen `f151611` (including `3132dca`, `f0fa6a0`) and Claude Opus direction report `616a34076a4b5189fd51ea2b09c7595322472a74`. This is a final investment recommendation, not a new experimental protocol. Independent review is complete for publication; see [Final independent review](#final-independent-review). My explicit GitHub approval remains necessary for a merge.
 
 My original question is how pedestrian recall changes from clear day to a held-out condition when a frozen detector's threshold is selected using clear-day data alone. My goal is a defensible research contribution at PhD depth. **I should consolidate the completed evidence now (D3), stop investment in the present threshold/calibration and arm-selector directions, and pivot the search for a PhD thrust. No established PhD thrust has emerged.** D2 is conditional benchmark-validity work, not the next required experiment; D1 is deferred. No human labeling, GPU allocation, new inference or paid work is started or requested here.
 
@@ -51,7 +51,7 @@ The feasible decisive action under the current authorization is complete: the ag
 
 G0 remains pending for the original confirmatory program, with group independence, revised-label provenance and valid population uncertainty unresolved. That does not erase completed real training, evaluator work, data counts and historical mechanical smoke. The [screen's G0 evidence table](2026-11-28_intervention_regret.md#g0-evidence-audit-not-gate-passage) distinguishes completed pilot evidence, unresolved claims and the obsolete local-GPU requirement. All future GPU work belongs on Colab; none occurs here.
 
-[Review dispositions](../collaboration/2026-11-28_final_package_dispositions.md) distinguish forwarded independent reviews from GPT Sol revisions. Claude has not assented to this rewrite. Independent review of the new arithmetic and integration remains required before PR creation; the coordinator owns that next task. My explicit GitHub approval remains necessary for a merge.
+[Review dispositions](../collaboration/2026-11-28_final_package_dispositions.md) distinguish forwarded independent reviews from GPT Sol revisions. Claude Opus completed independent review of the new arithmetic and integration with no blocking findings; see [Final independent review](#final-independent-review) for the reviewed commit and subsequent coordinator clarifications. My explicit GitHub approval remains necessary for a merge.
 
 ## Executed validation
 
