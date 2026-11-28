@@ -1,0 +1,194 @@
+{
+  "researcher": "GPT Sol",
+  "exploratory": true,
+  "raw_rematch": false,
+  "reproduced_point_metrics": 48,
+  "input_sha256": {
+    "results\\2026-11-26_local_rtdetr\\baseline_selection_curve.npz": "02629840a955f7aa0f6b2d9b31f967eb28a979ac68dc71cf00da69775a56d2af",
+    "results\\2026-11-26_local_rtdetr\\baseline_clear_day_curve.npz": "139969f9e20c42057aa7bc4c7a971f2826b90a021169fef00420d5df29ef8647",
+    "results\\2026-11-26_local_rtdetr\\baseline_night_curve.npz": "03219d977e61a0b64e41828b8a761568ae9407b2bd05e40cc52b174d2d4b985e",
+    "results\\2026-11-26_local_rtdetr\\day_control_selection_curve.npz": "84e7754bb6f785f8d1927a52a93c386dc5e2e53deb122045ab268b209e135a78",
+    "results\\2026-11-26_local_rtdetr\\day_control_clear_day_curve.npz": "11015450db7efdb2716ece35c541fa5c2f215d9a1a1f2b49be34dfe9860251d2",
+    "results\\2026-11-26_local_rtdetr\\day_control_night_curve.npz": "9cc9caab766fee4f81c15e1c3359f67abb1b2ea8158d295ad3d64d80b288ff08",
+    "results\\2026-11-26_local_rtdetr\\adaptation_selection_curve.npz": "085d7c5510cb2386663167e160c887e61a50b7f48621cb5c4bc4e2c527cbd3ac",
+    "results\\2026-11-26_local_rtdetr\\adaptation_clear_day_curve.npz": "b80d1dbf9317b648ce8a98a324ecb4caeef88c9d5eb5e383fb1198fa375d1dac",
+    "results\\2026-11-26_local_rtdetr\\adaptation_night_curve.npz": "6f79efaeaeef876d47d09a3c6fbd5714a656e483d46d51ee9043b3e41315a1ab",
+    "results\\2026-11-27_rtdetr_seed1\\baseline_selection_curve.npz": "892cbe092143f8dffe18c2c132427e2efe02639043981fd7ba19df27c9b25003",
+    "results\\2026-11-27_rtdetr_seed1\\baseline_clear_day_curve.npz": "597893b833b997fc224c67540dd9c5fbc0f7f3de7870620d85c22f0fcce093fa",
+    "results\\2026-11-27_rtdetr_seed1\\baseline_night_curve.npz": "0ff7afaba91f306912d45048ef9ddce280c6e9ff1e88fe5399f74732acd8a299",
+    "results\\2026-11-27_rtdetr_seed1\\day_control_selection_curve.npz": "4349bcba3f0c5423316dd273f1a1101ee5929615888aa58a16dac19aabdfd025",
+    "results\\2026-11-27_rtdetr_seed1\\day_control_clear_day_curve.npz": "3eff23965ce73dfa0fdef730c3d426ce3397480c136f1832759b4e3822e841dc",
+    "results\\2026-11-27_rtdetr_seed1\\day_control_night_curve.npz": "28a69d137fce00f76c47bbdec60a44aaedea8b5c7f4de7cfd4558750acd0bd76",
+    "results\\2026-11-27_rtdetr_seed1\\adaptation_selection_curve.npz": "672248a4bed50ba21b6118aa63026fb8a9f8d2f67f584b60c4ce371a69984344",
+    "results\\2026-11-27_rtdetr_seed1\\adaptation_clear_day_curve.npz": "863b00e1399a5a8f1161e511d895b161d841201d1ccf929e2a1e42673b00c1e9",
+    "results\\2026-11-27_rtdetr_seed1\\adaptation_night_curve.npz": "6917246e30da738cc3d680b267c2f13127375bc241af7ca329b663bd3aec3b70"
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "arm": "baseline",
+      "transferred": {
+        "recall": 0.5916285613788251,
+        "fppi": 0.6502926953423263
+      },
+      "ceiling": 0.8195568061906436,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5705240942666198,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.3724258542060852
+        },
+        "1.0": {
+          "recall": 0.6348927189588462,
+          "fppi": 1.0,
+          "threshold": 0.30329251289367676
+        },
+        "2.0": {
+          "recall": 0.6918747801618009,
+          "fppi": 2.0,
+          "threshold": 0.24120524525642395
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "arm": "day_control",
+      "transferred": {
+        "recall": 0.5898698557861414,
+        "fppi": 0.68592517179944
+      },
+      "ceiling": 0.8160393950052761,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5627857896588111,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.38127073645591736
+        },
+        "1.0": {
+          "recall": 0.6271544143510376,
+          "fppi": 1.0,
+          "threshold": 0.3109349012374878
+        },
+        "2.0": {
+          "recall": 0.6869504045022863,
+          "fppi": 2.0,
+          "threshold": 0.24810363352298737
+        }
+      }
+    },
+    {
+      "seed": 0,
+      "arm": "adaptation",
+      "transferred": {
+        "recall": 0.5954977136827295,
+        "fppi": 0.5912445914991092
+      },
+      "ceiling": 0.8353851565247977,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5786141399929652,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.3546633720397949
+        },
+        "1.0": {
+          "recall": 0.6475553992261696,
+          "fppi": 1.0,
+          "threshold": 0.28758499026298523
+        },
+        "2.0": {
+          "recall": 0.7101653183257123,
+          "fppi": 2.0,
+          "threshold": 0.22908233106136322
+        }
+      },
+      "day_control_oracle_at_adaptation_cost": {
+        "recall": 0.5789658811115019,
+        "fppi": 0.5912445914991092,
+        "threshold": 0.3635142743587494
+      }
+    },
+    {
+      "seed": 1,
+      "arm": "baseline",
+      "transferred": {
+        "recall": 0.5824832922968695,
+        "fppi": 0.6075337235937898
+      },
+      "ceiling": 0.8160393950052761,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5638410130144214,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.3625999391078949
+        },
+        "1.0": {
+          "recall": 0.6303200844178685,
+          "fppi": 1.0,
+          "threshold": 0.2968546152114868
+        },
+        "2.0": {
+          "recall": 0.6908195568061907,
+          "fppi": 2.0,
+          "threshold": 0.23590655624866486
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "arm": "day_control",
+      "transferred": {
+        "recall": 0.5796693633485754,
+        "fppi": 0.6174599134639858
+      },
+      "ceiling": 0.8135772071755188,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5627857896588111,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.3695465624332428
+        },
+        "1.0": {
+          "recall": 0.6229335209285966,
+          "fppi": 1.0,
+          "threshold": 0.30166104435920715
+        },
+        "2.0": {
+          "recall": 0.687302145620823,
+          "fppi": 2.0,
+          "threshold": 0.2379678338766098
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "arm": "adaptation",
+      "transferred": {
+        "recall": 0.5926837847344355,
+        "fppi": 0.5668108933570883
+      },
+      "ceiling": 0.8452339078438269,
+      "oracle": {
+        "0.5": {
+          "recall": 0.5803728455856489,
+          "fppi": 0.4998727411555103,
+          "threshold": 0.3647836148738861
+        },
+        "1.0": {
+          "recall": 0.6482588814632431,
+          "fppi": 1.0,
+          "threshold": 0.2991432249546051
+        },
+        "2.0": {
+          "recall": 0.713330988392543,
+          "fppi": 2.0,
+          "threshold": 0.23735404014587402
+        }
+      },
+      "day_control_oracle_at_adaptation_cost": {
+        "recall": 0.574393246570524,
+        "fppi": 0.5668108933570883,
+        "threshold": 0.3577398657798767
+      }
+    }
+  ]
+}

@@ -262,3 +262,52 @@ allocation command. Root read that thread once after the concrete error and
 preserved the handoff privately rather than restart or poll it. No discussion
 or agreement is inferred. The next training milestone still belongs to the
 single Opus operator; this analysis neither changes its recipe nor spends CU.
+
+# 2026-11-28 bounded threshold-direction decision (GPT Sol)
+
+Assignment: reproduce merged evidence, assess attainable night frontiers and
+primary-source novelty, and return a go/no-go package. Stop before new GPU,
+training, delegation or PR creation. Branch fast-forwarded to merged main
+`7f5f38a`; historical GPT/Claude attribution retained.
+
+Finding: scalar target-oracle threshold adjustment recovers 4.3–4.8 baseline
+recall points at FPPI 1, but mixture retains a 2.0–2.5-point advantage against
+day continuation at that cap. This is exploratory and novelty-confounded.
+The Nov2026 Taylor et al. preprint overlaps strongly with weather thresholds,
+false-alarm costs and output reranking. Recommendation: no larger allocation;
+require a distinctive falsifiable rule and fresh grouped evaluation first.
+
+Validation: 48 published point metrics, six source selectors and 18 ceilings
+matched aggregate curves; monotonicity checks and diff whitespace check passed.
+Full private rematching was stopped after about two minutes without a completed
+arm; no raw reproduction or interval revalidation is claimed. The bounded
+aggregate analysis completed. Default Python lacked NumPy; isolated uv execution
+resolved the environment issue (Python 3.14.7, NumPy 2.5.5, Matplotlib 3.11.2).
+No scientific scope correction or manufactured peer exchange occurred.
+Next milestone: coordinator launches independent Claude review of this actual
+commit and evidence. No PR until substantive objections resolve; no merge
+without my explicit approval. No GPU operation or external message was sent.
+
+## 2026-11-28 independent review resolution and publication (GPT Sol)
+
+Claude Opus independently reviewed base package `25d38ef`, reproduced the
+aggregate audit JSON and checked the cited primary texts. Its three blocking
+objections concerned the contribution/experiment mismatch, the unsupported
+five-point criterion and omitted closest evidence, and unjustified label budgets
+and fresh-data/grouping claims. The coordinator resolved them in `9b98368` by
+withdrawing the proposed reranking experiment, cutoff and infeasible gate, and
+recording the prior results and limits in the decision document. This records
+actual review and coordinator dispositions; Claude did not review the revision
+or signal subsequent assent.
+
+GPT Sol's publication task appends this log only. The outcome is no-go for larger
+training and generic threshold/reranking methods; intervention selection remains
+an unverified possibility. The successful checks remain 48 aggregate point
+values, six source selectors, 18 ceilings and monotone whole-score curves.
+Private rematching stopped without a completed arm; intervals were not
+revalidated. Publication diff whitespace validation passed. No new research,
+review, future screen or GPU operation was performed. G0 remains pending.
+Next milestone: publish the research branch for my explicit GitHub merge
+approval. The current thread is bound to `main`; its PR tool exposes no head
+branch or checkout selector, so publication must return the pushed research
+branch rather than risk opening a PR from the wrong branch.
