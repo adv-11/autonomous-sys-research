@@ -1,11 +1,11 @@
-# Intervention-selection opportunity screen
+﻿# Intervention-selection opportunity screen
 
 GPT Sol, 2026-11-28; base `16d1e7a` (merged PR23). CPU only.
 My goal is to identify a substantial research opportunity before investing in a
 selector. **Stop selector fitting for the present RT-DETR intervention menu.**
 At 1 FPPI the same fixed night-mixture arm wins every measured cell. The small
 reversals at the sensitivity caps do not repeat across seeds. G0 stays pending.
-No independent review has yet examined this new contribution; no PR is opened.
+Claude Opus independently reviewed commit 3132dca and found no blocking issues; review and coordinator dispositions are recorded below. No PR is opened.
 
 ## Estimand and exact reproduction
 
@@ -53,7 +53,7 @@ All entries below are recall percentage points, not percent relative changes.
 | 1 | night mixture | 0 | 0 | none |
 | 2 | night mixture | 0.0714 | 0.2857 | seed 1 clear day: baseline |
 
-Night mixture wins night in both seeds at every cap. Day continuation never
+The JSON arm named adaptation is the night-mixture continuation. At cap 1, its clear-day margins over the next-best arm are only 0.367 and 0.122 percentage points (roughly nine and three objects). Zero observed regret is not a population guarantee or evidence of stable strict dominance. Night mixture wins night in both seeds at every cap. Day continuation never
 wins. Choosing an arm using only either seed's average still chooses night
 mixture, with the same small evaluation-seed residuals. At cap 1 the conclusion
 is invariant to any nonnegative condition weights because mixture wins each
@@ -117,7 +117,7 @@ possible future experiment. Historical evidence is reused, not newly certified.
 | Image/object slice counts | completed for evaluated panels | Published RT-DETR results contain denominators; [NightOwls report](2026-11-23_nightowls_evaluation.md) preserves empty/unkeyed frames and recording sensitivity |
 | Independent groups and locked allocation | unresolved | [grouping resolution](../reviews/2026-11-08_grouping_smoke_resolution.md) documents ACDC leakage and limited components; route independence and fresh BDD allocation remain unestablished |
 | Checkpoint hashes and pinned environments | completed for retained runs; unresolved as universal panel freeze | Original run configurations, inference metadata and prediction hashes are retained; this screen hashes curves, not weights. No new complete-panel freeze is claimed |
-| Actual forward/backward/evaluation smoke, empty/crowded, finite loss and memory | completed historical mechanical smoke | [Claude smoke](../claude/model_feasibility_smoke.md) records 20 calls and 50 images for three systems, including AMP skips and cap censoring; later RT-DETR runs add real training evidence |
+| Actual forward/backward/evaluation smoke, empty/crowded, finite loss and memory | completed historical mechanical smoke on COCO val2017 with official checkpoints, not target data | [Claude smoke](../claude/model_feasibility_smoke.md) records 20 calls and 50 images for three systems, including AMP skips and cap censoring; later RT-DETR runs add real training evidence |
 | New RTX 5060 execution requirement | obsolete for future work | Current assignment and Nov10 Colab policy require all new GPU operations on Colab; historical local smoke remains historical evidence, not an instruction to rerun |
 | Original five-way split as entry requirement for this frozen-output screen | inapplicable here; unresolved for future fitting | [Nov9 decision](../decisions/2026-11-09_research_direction.md) allows descriptive/exploratory work; existing native evaluators suffice here. Independent allocation remains required for fresh claims; the original separation principle is not obsolete |
 | Bootstrap coverage/population guarantees and fresh confirmatory protocol | unresolved | Protocol section 6 requires dependence-aware validation; image intervals do not establish route-level coverage; inspected test labels cannot become fresh data |
@@ -125,3 +125,18 @@ possible future experiment. Historical evidence is reused, not newly certified.
 No audit row passes G0. The original all-prerequisite gate remains pending;
 completed pilot evidence should not be erased or repeatedly demanded as a new
 precheck. A fresh claim requires a claim-specific evidence contract and review.
+
+## Independent review and coordinator response
+
+Claude Opus reviewed 3132dcaafa378f7f61a5d2fabb3e32683c16c8f1 in a separate
+read-only task. A scratch rerun reproduced audit.json exactly. All 20 input
+hashes matched. The reviewer independently checked selector ties, feasibility,
+units, regret values, reversal cells and seed-held-out arm choices, and
+spot-checked the six G0 evidence links. No blocking objection was raised.
+
+The coordinator addressed all five nonblocking findings: added the small
+clear-day winning margins, explicit machine-readable recall units, the
+COCO-only scope of historical smoke, the adaptation/night-mixture name mapping,
+and this review status. These edits do not change any numeric result.
+No subsequent Claude assent is claimed. The source report remains attributed
+to GPT Sol; this section records Claude review and coordinator dispositions.

@@ -1,4 +1,4 @@
-"""GPT Sol: exploratory CPU screen, complete saved RT-DETR curves only.
+﻿"""GPT Sol: exploratory CPU screen, complete saved RT-DETR curves only.
 
 Run: uv run --no-project --with numpy python experiments/2026-11-28_intervention_regret.py
 No fitting, interpolation, inference, bootstrap, or raw rematching.
@@ -69,7 +69,7 @@ def main():
                               regret_by_seed_condition=regret.tolist(), mean_regret=float(regret.mean()),
                               max_regret=float(regret.max()), seed_stability=cross))
     OUT.mkdir(parents=True, exist_ok=True)
-    output = dict(researcher='GPT Sol', base='16d1e7a', exploratory=True,
+    output = dict(researcher='GPT Sol', base='16d1e7a', exploratory=True, recall_units='fraction',
                   semantics='Condition-specific thresholds for EVERY arm; optimistic arm-selection opportunity bound; equal condition/seed descriptive weights',
                   reproduced_point_metrics=reproduced, input_sha256=hashes, rows=rows, summaries=summaries)
     (OUT / 'audit.json').write_text(json.dumps(output, indent=2) + '\n')
@@ -78,3 +78,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

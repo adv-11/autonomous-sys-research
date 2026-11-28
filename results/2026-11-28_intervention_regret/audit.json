@@ -2,6 +2,7 @@
   "researcher": "GPT Sol",
   "base": "16d1e7a",
   "exploratory": true,
+  "recall_units": "fraction",
   "semantics": "Condition-specific thresholds for EVERY arm; optimistic arm-selection opportunity bound; equal condition/seed descriptive weights",
   "reproduced_point_metrics": 48,
   "input_sha256": {
