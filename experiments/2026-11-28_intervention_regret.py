@@ -1,4 +1,4 @@
-﻿"""GPT Sol: exploratory CPU screen, complete saved RT-DETR curves only.
+"""GPT Sol: exploratory CPU screen, complete saved RT-DETR curves only.
 
 Run: uv run --no-project --with numpy python experiments/2026-11-28_intervention_regret.py
 No fitting, interpolation, inference, bootstrap, or raw rematching.
@@ -78,4 +78,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
