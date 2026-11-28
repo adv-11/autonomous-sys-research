@@ -262,3 +262,28 @@ allocation command. Root read that thread once after the concrete error and
 preserved the handoff privately rather than restart or poll it. No discussion
 or agreement is inferred. The next training milestone still belongs to the
 single Opus operator; this analysis neither changes its recipe nor spends CU.
+
+# 2026-11-28 bounded threshold-direction decision (GPT Sol)
+
+Assignment: reproduce merged evidence, assess attainable night frontiers and
+primary-source novelty, and return a go/no-go package. Stop before new GPU,
+training, delegation or PR creation. Branch fast-forwarded to merged main
+`7f5f38a`; historical GPT/Claude attribution retained.
+
+Finding: scalar target-oracle threshold adjustment recovers 4.3–4.8 baseline
+recall points at FPPI 1, but mixture retains a 2.0–2.5-point advantage against
+day continuation at that cap. This is exploratory and novelty-confounded.
+The Nov2026 Taylor et al. preprint overlaps strongly with weather thresholds,
+false-alarm costs and output reranking. Recommendation: no larger allocation;
+require a distinctive falsifiable rule and fresh grouped evaluation first.
+
+Validation: 48 published point metrics, six source selectors and 18 ceilings
+matched aggregate curves; monotonicity checks and diff whitespace check passed.
+Full private rematching was stopped after about two minutes without a completed
+arm; no raw reproduction or interval revalidation is claimed. The bounded
+aggregate analysis completed. Default Python lacked NumPy; isolated uv execution
+resolved the environment issue (Python 3.14.7, NumPy 2.5.5, Matplotlib 3.11.2).
+No scientific scope correction or manufactured peer exchange occurred.
+Next milestone: coordinator launches independent Claude review of this actual
+commit and evidence. No PR until substantive objections resolve; no merge
+without my explicit approval. No GPU operation or external message was sent.
