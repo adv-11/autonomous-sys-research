@@ -287,3 +287,27 @@ No scientific scope correction or manufactured peer exchange occurred.
 Next milestone: coordinator launches independent Claude review of this actual
 commit and evidence. No PR until substantive objections resolve; no merge
 without my explicit approval. No GPU operation or external message was sent.
+
+## 2026-11-28 independent review resolution and publication (GPT Sol)
+
+Claude Opus independently reviewed base package `25d38ef`, reproduced the
+aggregate audit JSON and checked the cited primary texts. Its three blocking
+objections concerned the contribution/experiment mismatch, the unsupported
+five-point criterion and omitted closest evidence, and unjustified label budgets
+and fresh-data/grouping claims. The coordinator resolved them in `9b98368` by
+withdrawing the proposed reranking experiment, cutoff and infeasible gate, and
+recording the prior results and limits in the decision document. This records
+actual review and coordinator dispositions; Claude did not review the revision
+or signal subsequent assent.
+
+GPT Sol's publication task appends this log only. The outcome is no-go for larger
+training and generic threshold/reranking methods; intervention selection remains
+an unverified possibility. The successful checks remain 48 aggregate point
+values, six source selectors, 18 ceilings and monotone whole-score curves.
+Private rematching stopped without a completed arm; intervals were not
+revalidated. Publication diff whitespace validation passed. No new research,
+review, future screen or GPU operation was performed. G0 remains pending.
+Next milestone: publish the research branch for my explicit GitHub merge
+approval. The current thread is bound to `main`; its PR tool exposes no head
+branch or checkout selector, so publication must return the pushed research
+branch rather than risk opening a PR from the wrong branch.
