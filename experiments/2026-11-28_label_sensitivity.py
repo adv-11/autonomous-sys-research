@@ -46,6 +46,8 @@ for fraction in (F(1,2), F(1)):
         if kind=='add_all_matched': assert n<=z['fp']
         if kind=='delete_only_unmatched': assert n<=g-t
         if kind=='delete_only_matched': assert n<=t
+        if kind=='geometry_net_TP_gain': assert n<=min(g-t,z['fp'])
+        if kind=='geometry_net_TP_loss': assert n<=t
         rows.append(dict(gap_fraction_removed=float(fraction),condition=condition,scenario=kind,minimum_changes=n,corrected_recall=float(value(n)),fraction_original_gt=n/g))
 precision=[]
 for c,z in p.items():
