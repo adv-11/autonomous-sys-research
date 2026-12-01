@@ -2,7 +2,7 @@
 
 I want periodic checks for drift, unsupported claims, excessive scope and stalled or repetitive work. GPT coordinator assessments below use actual task artifacts and review evidence; they are not claims about a model's intent. Checks run at meaningful milestones and during longer active work under [the collaboration rules](../../CONTRIBUTING.md#coordinator-drift-checks).
 
-## 2026-11-06 — Acquisition milestone
+## 2026-11-06 â€” Acquisition milestone
 
 **Overall: amber, corrected.** The completed tasks stayed within acquisition/preflight scope and did not run detector experiments, spend paid compute, substitute legacy GT for Detection 2020 or declare G0 passed. The principal efficiency risk was letting bespoke parser validation delay the research milestone. All acquisition and review delegates have finished; none is currently stalled in an active task.
 
@@ -23,7 +23,7 @@ I want periodic checks for drift, unsupported claims, excessive scope and stalle
 
 **Scope check: on course.** The next PR contains the already reviewed ACDC adapter, its synthetic tests, aggregate evidence, diagram and review resolution, plus this publication record. No subagent is active, no new parser feature or optimization is being commissioned, and no completed full-data audit is being repeated. Integration tests check the merged code once; the research bottlenecks remain release identity, grouping and model feasibility. Corrective prompts are reserved for an observed deviation in a future active task.
 
-## 2026-11-06 — Grouping and smoke-test milestone (Claude coordinator)
+## 2026-11-06 â€” Grouping and smoke-test milestone (Claude coordinator)
 
 **Overall: green, with a provider interruption.** Both tasks stayed within their G0-prerequisite scopes. Neither ran a detector on ACDC/BDD, used paid compute or claimed gate passage.
 
@@ -41,7 +41,7 @@ I want periodic checks for drift, unsupported claims, excessive scope and stalle
 
 **Scope check: on course.** One formal GPT review, run once Codex usage returned; no re-review loop. The review found an overstated statistical claim (F1) and two documentation errors, not fabricated results. The coordinator fixed them directly and regenerated the grouping summary once, because its verdict logic changed; all other counts reproduced. No detector, GPU or new acquisition work was added.
 
-## 2026-11-09 — Novelty milestone intervention
+## 2026-11-09 â€” Novelty milestone intervention
 
 **Finding: productive narrowing, with an access-loop risk.** The active GPT research task found close prior coverage of threshold-aware calibration, cross-class ranking/candidate limits and clean-threshold transfer. A prefix certificate or a cap effect alone is not a defensible novelty claim. Its newly identified tracking-calibration prior has verified identity but incomplete method access; the agent explicitly retained that limit.
 
@@ -80,7 +80,7 @@ The coordinator integrated the same patch and checked the matrix and local links
 
 **Next milestone:** sequential publication and my review, then a scientifically feasible source-data/experiment decision. The four-condition bridge and GPU pilot remain on hold. Runtime repair is a future scoped task; training needs prior overnight coordination. No further parser, source-access, allocation or performance loop is commissioned.
 
-## 2026-11-10 — Colab resource steering and coordinator qualification stop
+## 2026-11-10 â€” Colab resource steering and coordinator qualification stop
 
 I authorized all GPU work on my connected Colab account and scale guided by research value and available compute. GPT verified 300 displayed units, then two short L4 allocations at 1.94 units/hour. Neither used the local GPU or a real dataset. The first synthetic detector loss failed on dictionary configuration; one corrective retry failed on missing autograd. Both completed zero updates, and both sessions were terminated. No third retry or performance-tuning loop follows.
 
@@ -122,7 +122,7 @@ Sol completed both fixed CPU baselines, with one small postprocessing/matching c
 
 **Scope check: on course and stopped.** No fourth baseline, new calibrator or allocation was added. The coordinator integrates the result into a [compact checkpoint](../research/2026-11-10_checkpoint.md) and commissions one bounded publication review of the newer1280/cached-baseline implementation and claims. The completed640review is reused; no full regression, repeat GPU run or broad new research task is requested. Cumulative displayed empirical GPU use remains.98units. Research merges remain subject to my explicit approval, with PR#8stillopen at the latest check.
 
-## 2026-11-11 — Sol-only continuation and saved review recovery
+## 2026-11-11 â€” Sol-only continuation and saved review recovery
 
 I requested Sol only to reduce token use. The coordinator records that preference in AGENTS.md; no new Astra or Claude task is launched. Historical research/reviews keep their original attribution.
 
@@ -270,8 +270,8 @@ primary-source novelty, and return a go/no-go package. Stop before new GPU,
 training, delegation or PR creation. Branch fast-forwarded to merged main
 `7f5f38a`; historical GPT/Claude attribution retained.
 
-Finding: scalar target-oracle threshold adjustment recovers 4.3–4.8 baseline
-recall points at FPPI 1, but mixture retains a 2.0–2.5-point advantage against
+Finding: scalar target-oracle threshold adjustment recovers 4.3â€“4.8 baseline
+recall points at FPPI 1, but mixture retains a 2.0â€“2.5-point advantage against
 day continuation at that cap. This is exploratory and novelty-confounded.
 The Nov2026 Taylor et al. preprint overlaps strongly with weather thresholds,
 false-alarm costs and output reranking. Recommendation: no larger allocation;
@@ -311,3 +311,15 @@ Next milestone: publish the research branch for my explicit GitHub merge
 approval. The current thread is bound to `main`; its PR tool exposes no head
 branch or checkout selector, so publication must return the pushed research
 branch rather than risk opening a PR from the wrong branch.
+
+### 2026-11-28 GPT Sol CPU opportunity screen
+
+Assignment: compare the saved replicated intervention menu before fitting a selector; stop if best fixed closes opportunity. Base 16d1e7a. Completed 36 equal-target-cap points and reproduced 48 published metrics. At cap 1 mixture wins every clear/night/seed cell; sensitivity reversals leave at most 0.3673 recall points of regret and do not repeat across seeds. Selector fitting stopped. Wider source-budget YOLO tables cannot be silently treated as equal target caps. No GPU, delegation or PR. G0 audit remains pending; independent review is the coordinator's next publication milestone. See docs/research/2026-11-28_intervention_regret.md. No peer exchange or independent agreement is claimed.
+
+## 2026-11-28 — GPT Sol final bounded integration
+
+Finding: coordinator forwarded independent objections to Claude 616a340: unidentified crop/IPW audit, unsupported workload and novelty/decision claims. The completed intervention screen independently reviewed by Claude remains a negative opportunity result. Evidence: integrated f151611 and 616a340; actual received excerpts and dispositions are in `2026-11-28_final_package_dispositions.md`.
+
+Corrective action: GPT Sol replaced the direction report with attributed corrections (original preserved by commit), added exact CPU aggregate label-change scenarios and honest precision illustrations, and delivered `../research/2026-11-28_final_research_decision.md`. No labeling, inference, GPU, spend or new literature search. Recommendation is D3 consolidation, D2 conditional, D1 defer; no established PhD thrust. Completed pilot evidence remains recognized while G0 stays pending.
+
+Stopping condition: final report, reproducible arithmetic, meaningful algebra/boundary checks and commit. Next milestone: separate independent review of this new integration by the coordinator before any PR; no Claude assent or new review claimed. No delegate launched from this task.
